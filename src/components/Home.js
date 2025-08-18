@@ -142,8 +142,8 @@ export default function Home() {
         {
           title: 'Red Social Agropecuaria',
           description: 'App en React Native con backend en Django REST Framework...',
-          chips: ['React Native', 'Django REST', 'PostgreSQL'],
-          links: { demo: '#', source: '#' },
+          chips: ['Movil', 'Plataforma', 'React Native', 'Django REST', 'PostgreSQL'],
+          links: { demo: '#', source: '/proyectos/red-social' },
           image: proj1Banner,
           fullWidth: true,
           tallBanner: true,
@@ -152,8 +152,8 @@ export default function Home() {
         },
         {
           title: 'Sistema de Facturación FKYB SOFTWARE',
-          description: 'Proyecto desarrollado con Django, PostgreSQL e integración con API de Hacienda Costa Rica.',
-          chips: ['Django', 'PostgreSQL', 'Bootstrap'],
+          description: 'Proyecto desarrollado para una empresa ferretera de la localidad en San jéronimo de moravia en San josé Costa Rica Sistema desarrollado con Django, PostgreSQL e integración con API de Hacienda Costa Rica.',
+          chips: ['Web', 'Sistema', 'Django', 'PostgreSQL', 'Bootstrap'],
           links: { demo: '#', source: '/proyectos/facturacion' },
           image: proj2Banner,
           fullWidth: true,
